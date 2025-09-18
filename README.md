@@ -1,4 +1,5 @@
 # На исходном сервере
+sudo chmod +x network_audit.sh
 sudo ./network_audit.sh
 
 # Копирование на новый сервер
